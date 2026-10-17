@@ -72,7 +72,7 @@
 
 <body>
 	<div class="container m-auto py-3">
-		<img src="img/ohsaka.jpg" class="img-thumbnail float-end" alt="Portrait" style="max-width: 200px;">
+		<img src="img/ohsaka_2.jpg" class="img-thumbnail float-end" alt="Portrait" style="max-width: 200px;">
 		<h1>Naoto Ohsaka</h1>
 		<p class="lead fs-3 fw-normal">Welcome to my homepage !!</p>
 		<div><i class="bi bi-camera-fill"></i> <a href="./img/photo2024.jpg">Photo</a> (taken by <a href="https://sites.google.com/view/koyo-hayashi">Koyo Hayashi</a>, January 2024)</div>
@@ -417,6 +417,32 @@
 		<ol reversed>
 
 			<li>
+				<span class="badge text-bg-info">New!!</span> Nondeterministic $\sqrt{n}$-Approximation for Independent Set Reconfiguration.<br>
+				<u>Naoto Ohsaka</u>.<br>
+				<a href="https://www.siam.org/conferences-events/siam-conferences/soda27/">38th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2027)</a>. <br>
+				<button type="button" class="btn btn-warning" data-bs-toggle="collapse" data-bs-target="#SODA2027_abst" aria-expanded="false" aria-controls="SODA2027_abst">
+					<i class="bi bi-chevron-expand"></i> Abstract
+				</button>
+				<div class="collapse" id="SODA2027_abst">
+					<p>
+						In the $\textsf{Maxmin Independent Set Reconfiguration}$ problem, given two independent sets of an $n$-vertex graph, we seek to transform one into the other by repeatedly adding or removing a single vertex, while passing only through independent sets.
+						The objective is to maximize the minimum size of the independent sets along the transformation.
+						On the hardness side,
+						Ito, Demaine, Harvey, Papadimitriou, Sideri, Uehara, and Uno (TCS 2011) proved that an $n^{1-\varepsilon}$-factor approximation is $\mathbf{NP}$-hard for any $\varepsilon > 0$,
+						and Hirahara and Ohsaka (STOC 2024) proved that an $n^{\Omega(1)}$-factor approximation is $\mathbf{PSPACE}$-hard.
+						On the algorithmic side, Hoang, Ohsaka, Saito, and Tamura (ICALP 2026) recently developed a deterministic polynomial-time $\frac{n}{\log n}$-factor approximation algorithm.
+						In this paper, we develop a <i>nondeterministic</i> polynomial-time $\sqrt{n}$-factor approximation algorithm for this problem.
+						To the best of our knowledge, this is the first reconfiguration problem whose approximation landscape separates three complexity classes believed to be distinct.
+					</p>
+					<p>
+						We also consider a generalization of $\textsf{Maxmin Independent Set Reconfiguration}$ to independence systems.
+						For this problem, we show that an $N^{\frac{1}{2}-\varepsilon}$-factor approximation is $\mathbf{PSPACE}$-hard for any $\varepsilon > 0$, where $N$ is the size of the ground set.
+					</p>
+				</div>
+			</li>
+
+
+			<li>
 				<span class="badge text-bg-info">New!!</span> Tight Inapproximability of Target Set Reconfiguration.<br>
 				<u>Naoto Ohsaka</u>.<br>
 				<a href="https://www.sciencedirect.com/journal/discrete-applied-mathematics">Discrete Applied Mathematics (DAM)</a>. <br>
@@ -469,7 +495,7 @@
 
 
 			<li>
-				<span class="badge text-bg-info">New!!</span> On (In)approximability of MaxMin Independent Set Reconfiguration.<br>
+				On (In)approximability of MaxMin Independent Set Reconfiguration.<br>
 				<a href="https://pelluceed.github.io/">Hung P. Hoang</a>,
 				<u>Naoto Ohsaka</u>,
 				<a href="https://srin728.github.io/">Rin Saito</a>,
@@ -1915,7 +1941,7 @@
 		<hr>
 
 		<div class="lead"><a href="./rejections.txt">My Rejection History</a></div>
-		<div class="float-end">Last modified: August 21st, 2026</div>
+		<div class="float-end">Last modified: October 17th, 2026</div>
 	</div>
 
 	<script src="js/bootstrap.bundle.min.js"></script>
