@@ -123,7 +123,7 @@
 				<div class="card card-body">
 					<p class="card-text">
 						<span class="badge text-bg-secondary"><i class="bi bi-magic"></i> Highlight</span>
-						When I started studying reconfiguration problems, I was very intrigued by <b>PSPACE</b>-hardness of approximation, an open problem posed by (Ito, Demaine, Harvey, Papadimitriou, Sideri, Uehara, and Uno. ISAAC 2008; TCS 2011).
+						When I started studying reconfiguration problems, I was very intrigued by <b>PSPACE</b>-hardness of approximation, an open problem posed by (Ito–Demaine–Harvey–Papadimitriou–Sideri–Uehara–Uno ISAAC 2008; TCS 2011).
 						Towards its resolution, I introduced the <i>Reconfiguration Inapproximability Hypothesis</i> (RIH) as a reconfiguration analogue of the PCP theorem.
 						Starting from RIH, I created a series of gap-preserving reductions to give evidence that several reconfiguration problems are <b>PSPACE</b>-hard to approximate.
 						Subsequently, in a joint work with <a href="https://researchmap.jp/shuichi.hirahara?lang=en">Shuichi Hirahara</a> (STOC 2024), we proved RIH.
@@ -186,7 +186,7 @@
 						We presented a new PCP-type characterization of <b>PSPACE</b>, namely <i>probabilistically checkable reconfiguration proof</i> (PCRP).
 						<!--Our PCRP theorem states that any <b>PSPACE</b> computation can be encoded into an exponentially long reconfiguration sequence of polynomial length proofs,
 						each of which is probabilistically checkable.-->
-						Using the new characterization, we proved RIH, thereby affirmatively resolving the open problem posed by (Ito, Demaine, Harvey, Papadimitriou, Sideri, Uehara, and Uno. ISAAC 2008; TCS 2011).
+						Using the new characterization, we proved RIH, thereby affirmatively resolving the open problem posed by (Ito–Demaine–Harvey–Papadimitriou–Sideri–Uehara–Uno ISAAC 2008; TCS 2011).
 						In particular, my previous <b>PSPACE</b>-hardness results (STACS 2023; SODA 2024) now hold unconditionally.
 						Independently, <a href="https://cskarthikcs.github.io/">Karthik C. S.</a> and <a href="https://pasin30055.github.io/">Pasin Manurangsi</a> also <a href="https://eccc.weizmann.ac.il/report/2024/007/">proved</a> RIH.
 					</p>
@@ -224,6 +224,7 @@
 			</li>
 
 
+			<!--
 			<li>
 				Alphabet Reduction for Reconfiguration Problems.<br>
 				<u>Naoto Ohsaka</u>.<br>
@@ -241,7 +242,6 @@
 					<p class="card-text">
 						<span class="badge text-bg-secondary"><i class="bi bi-magic"></i> Highlight</span>
 						Given the resolution of RIH, there was still not a “universal” PCRP system for <b>PSPACE</b> having <i>explicit values</i> of soundness, query complexity, and alphabet size.
-						<!--One reason was that gap amplification (SODA 2024) makes alphabet size gigantic (that depends on PCRP's gap).-->
 						In this paper, I developed alphabet reduction à la (Dinur. JACM 2007).
 						Putting (STACS 2023; SODA 2024; STOC 2024) together, I obtained a PCRP system with
 						soundness $\varepsilon = 10^{-18}$, query complexity $q = 2$, alphabet size $W = 2{,}000{,}000$.
@@ -249,8 +249,10 @@
 					</p>
 				</div>
 			</li>
+			-->
 
 
+			<!--
 			<li>
 				Asymptotically Optimal Inapproximability of Maxmin $k$-Cut Reconfiguration.<br>
 				<a href="https://researchmap.jp/shuichi.hirahara?lang=en">Shuichi Hirahara</a> and
@@ -279,6 +281,7 @@
 					</p>
 				</div>
 			</li>
+			-->
 
 
 			<li>
@@ -297,7 +300,6 @@
 						Even after proving the PCRP theorem, I still felt that its proof is a bit “awkward.”
 						In this paper, I gave an alternative proof of the PCRP theorem that I think is simpler than those of Hirahara and Ohsaka (STOC 2024) and Karthik C. S. and Manurangsi.
 						Specifically, I was able to build a PCRP system by combining simple <i>robustization</i> and <i>composition</i> steps in a modular fashion.
-						<!--The crux of implementing the robustization step is a special error-correcting code that enjoys both <i>list decodability</i> and <i>reconfigurability</i> (ICALP 2024).-->
 						I believe that my new construction is more streamlined and
 						that the concept of “reconfigurability” of error-correcting codes (ICALP 2024) will find further applications.
 					</p>
@@ -344,11 +346,17 @@
 				<a href="https://researchmap.jp/shuichi.hirahara?lang=en">Shuichi Hirahara</a> and
 				<u>Naoto Ohsaka</u>.<br>
 				<a href="https://focs.computer.org/2026/">67th IEEE Symposium on Foundations of Computer Science (FOCS 2026)</a>. <br>
+				<a class="btn btn-primary" href="https://doi.org/10.1109/FOCS68528.2026.00117">
+					<i class="ai ai-ieee"></i> Paper
+				</a>
 				<a class="btn btn-primary" href="https://arxiv.org/abs/2607.28099">
 					<i class="ai ai-arxiv"></i> arXiv
 				</a>
 				<a class="btn btn-primary" href="https://eccc.weizmann.ac.il/report/2026/136/">
 					<i class="bi bi-file-pdf-fill"></i> ECCC
+				</a>
+				<a class="btn btn-success" href="./slides/FOCS2026.pdf">
+					<i class="bi bi-file-slides-fill"></i> Slides
 				</a>
 				<div class="card card-body">
 					<p class="card-text">
@@ -356,11 +364,26 @@
 						We demonstrated that the approximation threshold for the <span class="small-caps">Maxmin $q$-CSP Reconfiguration</span> problem is $\frac{1}{2^{q-1}}$, which is a reconfiguration analogue of <span class="small-caps">Max $q$-CSP</span>.
 						Specifically, we proved that a $\left(\frac{1}{2^{q-1}}+\varepsilon\right)$-factor approximation is <b>PSPACE</b>-hard, and a $\left(\frac{1}{2^{q-1}}-\varepsilon\right)$-factor approximation is in <b>NP</b>.
 						Our results together with (SODA 2024 & TALG 2026) imply an interesting consequence that the approximability of <span class="small-caps">Maxmin 4-CSP Reconfiguration</span> can be both <b>NP</b>-complete and <b>PSPACE</b>-complete.
-						This is the first <b>PSPACE</b>-complete reconfiguration problem whose approximate version is <b>NP</b>-complete.
+						This is the first <b>PSPACE</b>-complete reconfiguration problem whose approximate version can be <b>NP</b>-complete.
 						<!--
 						Our proof of the <b>PSPACE</b>-hardness result is based on a new tolerant $q$-query direct-product tester,
 						which exhibits the fine-grained relation between the acceptance probability and the approximate agreement with direct product functions.
 						-->
+					</p>
+				</div>
+			</li>
+
+			<li>
+				<span class="badge text-bg-info">New!!</span> Nondeterministic $\sqrt{n}$-Approximation for Independent Set Reconfiguration.<br>
+				<u>Naoto Ohsaka</u>.<br>
+				<a href="https://www.siam.org/conferences-events/siam-conferences/soda27/">38th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2027)</a>. <br>
+				<div class="card card-body">
+					<p class="card-text">
+						<span class="badge text-bg-secondary"><i class="bi bi-magic"></i> Highlight</span>
+						After the development of an $\frac{n}{\log n}$-factor approximation algorithms for <span class="small-caps">Independent Set Reconfiguration</span> (Hoang–Ohsaka–Saito–Tamura ICALP 2026), I started exploring the potential power of nondeterminism.
+						In this paper, I found that <span class="small-caps">Independent Set Reconfiguration</span> admits a <i>nondeterministic</i> polynomial-time $\sqrt{n}$-factor approximation algorithm.
+						Our result along with existing work reveals that the approximation landscape of this problem separates <b>P</b>, <b>NP</b>, and <b>PSPACE</b>.
+						This was somewhat surprising because I thought that <b>NP</b>-hardness of approximation would imply <b>PSPACE</b>-hardness of the same approximation factor, e.g., <span class="small-caps"> Set Cover Reconfiguration</span> (Hirahara–Ohsaka ICALP 2024).
 					</p>
 				</div>
 			</li>
@@ -476,11 +499,17 @@
 				<button type="button" class="btn btn-warning" data-bs-toggle="collapse" data-bs-target="#FOCS2026_abst" aria-expanded="false" aria-controls="FOCS2026_abst">
 					<i class="bi bi-chevron-expand"></i> Abstract
 				</button>
+				<a class="btn btn-primary" href="https://doi.org/10.1109/FOCS68528.2026.00117">
+					<i class="ai ai-ieee"></i> Paper
+				</a>
 				<a class="btn btn-primary" href="https://arxiv.org/abs/2607.28099">
 					<i class="ai ai-arxiv"></i> arXiv
 				</a>
 				<a class="btn btn-primary" href="https://eccc.weizmann.ac.il/report/2026/136/">
 					<i class="bi bi-file-pdf-fill"></i> ECCC
+				</a>
+				<a class="btn btn-success" href="./slides/FOCS2026.pdf">
+					<i class="bi bi-file-slides-fill"></i> Slides
 				</a>
 				<div class="collapse" id="FOCS2026_abst">
 					<p>
@@ -1941,7 +1970,7 @@
 		<hr>
 
 		<div class="lead"><a href="./rejections.txt">My Rejection History</a></div>
-		<div class="float-end">Last modified: October 17th, 2026</div>
+		<div class="float-end">Last modified: December 26th, 2026</div>
 	</div>
 
 	<script src="js/bootstrap.bundle.min.js"></script>
